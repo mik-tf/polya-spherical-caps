@@ -1,6 +1,6 @@
 {
   "title": "The Sharp Pólya Radius for Geodesic Caps: Dirichlet and Neumann on the Two-Sphere, Dirichlet on the Three-Sphere",
-  "version": "1.0",
+  "version": "1.0.1",
   "upload_type": "publication",
   "publication_type": "preprint",
   "description": "Pólya's inequality for spherical caps: Dirichlet and Neumann on S^2 hold exactly up to the hemisphere; Dirichlet on S^3 holds exactly up to an explicit radius near 83.19 degrees.",

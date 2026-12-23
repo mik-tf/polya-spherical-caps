@@ -2,7 +2,9 @@
 
 Pólya's inequality for spherical caps: Dirichlet and Neumann on S^2 hold exactly up to the hemisphere; Dirichlet on S^3 holds exactly up to an explicit radius near 83.19 degrees.
 
-Version 1.0, 2026-12-23. (DOI to be added)
+Version 1.0.1, 2026-12-23. (DOI: [10.5281/zenodo.25571365](https://doi.org/10.5281/zenodo.25571365))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25571365.svg)](https://doi.org/10.5281/zenodo.25571365)
 
 ## Main Result
 

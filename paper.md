@@ -26,7 +26,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 35P15, 35P20, 58J50, 33C45, 11P21.
 
-*Version 1.0, 2026-12-23. This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-23. DOI: [10.5281/zenodo.25571365](https://doi.org/10.5281/zenodo.25571365). CC BY 4.0; the accompanying code is MIT-licensed.*
 
 # Introduction {#sec.intro}
 
@@ -306,7 +306,7 @@ Two natural directions are not treated here: the Neumann problem for caps on $S^
 
 # Code and data {#sec.code .unnumbered}
 
-The programs of Section 8 are in the folder `code/` published with this paper. They need Python 3, mpmath and sympy, take no input data, and print the values quoted here. The code and data are archived at https://github.com/mik-tf/polya-spherical-caps; the archived DOI is added in version 1.0.1.
+The programs of Section 8 are in the folder `code/` published with this paper. They need Python 3, mpmath and sympy, take no input data, and print the values quoted here. The code and data are archived at https://github.com/mik-tf/polya-spherical-caps (DOI: 10.5281/zenodo.25571365).
 
 # Use of AI {#sec.ai .unnumbered}
 

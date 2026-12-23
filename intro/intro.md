@@ -24,7 +24,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Pólya's inequality; spherical cap; drum eigenvalues; Weyl's law; hemisphere; lattice points; interval arithmetic.
 
-*Version 1.0, 2026-12-23. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-23. DOI: [10.5281/zenodo.25571365](https://doi.org/10.5281/zenodo.25571365). This text is licensed under CC BY 4.0.*
 
 # The question {#sec.question}
 
