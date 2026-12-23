@@ -1,0 +1,32 @@
+{
+  "title": "The Sharp Pólya Radius for Geodesic Caps: Dirichlet and Neumann on the Two-Sphere, Dirichlet on the Three-Sphere",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "Pólya's inequality for spherical caps: Dirichlet and Neumann on S^2 hold exactly up to the hemisphere; Dirichlet on S^3 holds exactly up to an explicit radius near 83.19 degrees.",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Pólya's conjecture",
+    "spherical cap",
+    "Laplace-Beltrami operator",
+    "eigenvalue counting function",
+    "Ferrers functions",
+    "lattice points",
+    "interval arithmetic"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/polya-spherical-caps",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ]
+}

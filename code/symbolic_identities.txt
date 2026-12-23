@@ -1,0 +1,10 @@
+ok   eps_D formula
+   A(t,k,y) = 32*k*t**3 + 24*k*t**2 + 4*k*t + 48*t**4 + 24*t**3 + 3*t**2 + y**3*(112*k**2*t**2 + 96*k**2*t + 12*k**2) + y**2*(224*k**2*t**2 + 192*k**2*t + 24*k**2 + 160*k*t**3 + 104*k*t**2 + 16*k*t) + y*(112*k**2*t**2 + 96*k**2*t + 12*k**2 + 192*k*t**3 + 128*k*t**2 + 20*k*t + 48*t**4 + 24*t**3 + 3*t**2)
+ok   eps_N=-A/(t^2(4t+1)^3), A positive
+ok   d eps_N/dy=-B/(t^3(4t+1)^4), B positive
+ok   eps_N(0)
+ok   1-(1+eps_N0)(Q/L)(1+eps_D0) numerator
+ok   F(x+1)^2/F(x)^2 num-den=1/16
+ok   H(x)/H(x+1) den-num=16x^2+16x+9
+ok   S^3 last block
+ALL IDENTITIES VERIFIED

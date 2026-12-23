@@ -1,0 +1,1 @@
+CERTIFIED K=3..240, all c in [0,1]: {'boxes': 4470, 'evals': 75909, 'minw': 0.00048828125}
